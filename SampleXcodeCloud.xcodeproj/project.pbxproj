@@ -6,6 +6,22 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		00F04F812F306B2F00B27BCE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00F04F762F306B2F00B27BCE /* AppDelegate.swift */; };
+		00F04F822F306B2F00B27BCE /* FirstViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00F04F782F306B2F00B27BCE /* FirstViewController.swift */; };
+		00F04F832F306B2F00B27BCE /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00F04F7E2F306B2F00B27BCE /* SceneDelegate.swift */; };
+		00F04F842F306B2F00B27BCE /* SecondViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00F04F7F2F306B2F00B27BCE /* SecondViewController.swift */; };
+		00F04F852F306B2F00B27BCE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 00F04F772F306B2F00B27BCE /* Assets.xcassets */; };
+		00F04F872F306B2F00B27BCE /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 00F04F7B2F306B2F00B27BCE /* LaunchScreen.storyboard */; };
+		00F04F882F306B2F00B27BCE /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 00F04F7D2F306B2F00B27BCE /* Main.storyboard */; };
+		00F04F8A2F306B4A00B27BCE /* RootViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00F04F892F306B4A00B27BCE /* RootViewController.swift */; };
+		00F04F972F30713000B27BCE /* FirstViewRobot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00F04F912F30713000B27BCE /* FirstViewRobot.swift */; };
+		00F04F982F30713000B27BCE /* RootViewRobot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00F04F922F30713000B27BCE /* RootViewRobot.swift */; };
+		00F04F992F30713000B27BCE /* SampleXcodeCloudUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00F04F932F30713000B27BCE /* SampleXcodeCloudUITests.swift */; };
+		00F04F9A2F30713000B27BCE /* SampleXcodeCloudUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00F04F942F30713000B27BCE /* SampleXcodeCloudUITestsLaunchTests.swift */; };
+		00F04F9B2F30713000B27BCE /* SecondViewRobot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00F04F952F30713000B27BCE /* SecondViewRobot.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		00F04F572F306A1300B27BCE /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,35 +43,26 @@
 		00F04F402F306A1000B27BCE /* SampleXcodeCloud.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SampleXcodeCloud.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		00F04F562F306A1300B27BCE /* SampleXcodeCloudTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SampleXcodeCloudTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		00F04F602F306A1300B27BCE /* SampleXcodeCloudUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SampleXcodeCloudUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		00F04F762F306B2F00B27BCE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		00F04F772F306B2F00B27BCE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		00F04F782F306B2F00B27BCE /* FirstViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirstViewController.swift; sourceTree = "<group>"; };
+		00F04F792F306B2F00B27BCE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		00F04F7A2F306B2F00B27BCE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		00F04F7C2F306B2F00B27BCE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		00F04F7E2F306B2F00B27BCE /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		00F04F7F2F306B2F00B27BCE /* SecondViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecondViewController.swift; sourceTree = "<group>"; };
+		00F04F892F306B4A00B27BCE /* RootViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootViewController.swift; sourceTree = "<group>"; };
+		00F04F912F30713000B27BCE /* FirstViewRobot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirstViewRobot.swift; sourceTree = "<group>"; };
+		00F04F922F30713000B27BCE /* RootViewRobot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootViewRobot.swift; sourceTree = "<group>"; };
+		00F04F932F30713000B27BCE /* SampleXcodeCloudUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleXcodeCloudUITests.swift; sourceTree = "<group>"; };
+		00F04F942F30713000B27BCE /* SampleXcodeCloudUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleXcodeCloudUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		00F04F952F30713000B27BCE /* SecondViewRobot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecondViewRobot.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		00F04F682F306A1300B27BCE /* Exceptions for "SampleXcodeCloud" folder in "SampleXcodeCloud" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 00F04F3F2F306A1000B27BCE /* SampleXcodeCloud */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		00F04F422F306A1000B27BCE /* SampleXcodeCloud */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				00F04F682F306A1300B27BCE /* Exceptions for "SampleXcodeCloud" folder in "SampleXcodeCloud" target */,
-			);
-			path = SampleXcodeCloud;
-			sourceTree = "<group>";
-		};
 		00F04F592F306A1300B27BCE /* SampleXcodeCloudTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = SampleXcodeCloudTests;
-			sourceTree = "<group>";
-		};
-		00F04F632F306A1300B27BCE /* SampleXcodeCloudUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = SampleXcodeCloudUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -88,9 +95,9 @@
 		00F04F372F306A1000B27BCE = {
 			isa = PBXGroup;
 			children = (
-				00F04F422F306A1000B27BCE /* SampleXcodeCloud */,
+				00F04F802F306B2F00B27BCE /* SampleXcodeCloud */,
 				00F04F592F306A1300B27BCE /* SampleXcodeCloudTests */,
-				00F04F632F306A1300B27BCE /* SampleXcodeCloudUITests */,
+				00F04F962F30713000B27BCE /* SampleXcodeCloudUITests */,
 				00F04F412F306A1000B27BCE /* Products */,
 			);
 			sourceTree = "<group>";
@@ -103,6 +110,34 @@
 				00F04F602F306A1300B27BCE /* SampleXcodeCloudUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		00F04F802F306B2F00B27BCE /* SampleXcodeCloud */ = {
+			isa = PBXGroup;
+			children = (
+				00F04F762F306B2F00B27BCE /* AppDelegate.swift */,
+				00F04F772F306B2F00B27BCE /* Assets.xcassets */,
+				00F04F792F306B2F00B27BCE /* Info.plist */,
+				00F04F7B2F306B2F00B27BCE /* LaunchScreen.storyboard */,
+				00F04F7D2F306B2F00B27BCE /* Main.storyboard */,
+				00F04F7E2F306B2F00B27BCE /* SceneDelegate.swift */,
+				00F04F892F306B4A00B27BCE /* RootViewController.swift */,
+				00F04F782F306B2F00B27BCE /* FirstViewController.swift */,
+				00F04F7F2F306B2F00B27BCE /* SecondViewController.swift */,
+			);
+			path = SampleXcodeCloud;
+			sourceTree = "<group>";
+		};
+		00F04F962F30713000B27BCE /* SampleXcodeCloudUITests */ = {
+			isa = PBXGroup;
+			children = (
+				00F04F932F30713000B27BCE /* SampleXcodeCloudUITests.swift */,
+				00F04F942F30713000B27BCE /* SampleXcodeCloudUITestsLaunchTests.swift */,
+				00F04F922F30713000B27BCE /* RootViewRobot.swift */,
+				00F04F912F30713000B27BCE /* FirstViewRobot.swift */,
+				00F04F952F30713000B27BCE /* SecondViewRobot.swift */,
+			);
+			path = SampleXcodeCloudUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -119,9 +154,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				00F04F422F306A1000B27BCE /* SampleXcodeCloud */,
 			);
 			name = SampleXcodeCloud;
 			packageProductDependencies = (
@@ -165,9 +197,6 @@
 			);
 			dependencies = (
 				00F04F622F306A1300B27BCE /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				00F04F632F306A1300B27BCE /* SampleXcodeCloudUITests */,
 			);
 			name = SampleXcodeCloudUITests;
 			packageProductDependencies = (
@@ -225,6 +254,9 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				00F04F852F306B2F00B27BCE /* Assets.xcassets in Resources */,
+				00F04F872F306B2F00B27BCE /* LaunchScreen.storyboard in Resources */,
+				00F04F882F306B2F00B27BCE /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -249,6 +281,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				00F04F812F306B2F00B27BCE /* AppDelegate.swift in Sources */,
+				00F04F822F306B2F00B27BCE /* FirstViewController.swift in Sources */,
+				00F04F8A2F306B4A00B27BCE /* RootViewController.swift in Sources */,
+				00F04F832F306B2F00B27BCE /* SceneDelegate.swift in Sources */,
+				00F04F842F306B2F00B27BCE /* SecondViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -263,6 +300,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				00F04F972F30713000B27BCE /* FirstViewRobot.swift in Sources */,
+				00F04F982F30713000B27BCE /* RootViewRobot.swift in Sources */,
+				00F04F992F30713000B27BCE /* SampleXcodeCloudUITests.swift in Sources */,
+				00F04F9A2F30713000B27BCE /* SampleXcodeCloudUITestsLaunchTests.swift in Sources */,
+				00F04F9B2F30713000B27BCE /* SecondViewRobot.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -280,6 +322,25 @@
 			targetProxy = 00F04F612F306A1300B27BCE /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		00F04F7B2F306B2F00B27BCE /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				00F04F7A2F306B2F00B27BCE /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		00F04F7D2F306B2F00B27BCE /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				00F04F7C2F306B2F00B27BCE /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		00F04F6A2F306A1300B27BCE /* Debug */ = {
